@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0f0f1a;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.header h1 {
+  font-size: 3rem;
+  color: #eba0df;
+  letter-spacing: 2px;
+  text-shadow: 0 5px 6px rgba(49, 212, 237, 0.4);
+}
+
+.header .subtitle {
+  font-size: 1rem;
+  color: #888;
+  margin-top: 8px;
+  letter-spacing: 1px;
+}
+
+/* Grid */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* Card */
+.movie-card {
+  background: #5d0147;
+  border: 1px solid #1818e0;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+.trending-card {
+  border-color: #f5a623;
+  box-shadow: 0 0 16px rgba(245, 166, 35, 0.2);
+}
+
+.movie-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+}
+
+.movie-rating {
+  font-size: 0.9rem;
+  color: #ffd700;
+}
+
+.movie-genre {
+  font-size: 0.85rem;
+  color: #aaa;
+  text-transform: capitalize;
+}
+
+/* Badges */
+.badge {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.badge-top {
+  color: #ff6b35;
+}
+
+.badge-mid {
+  color: #4caf50;
+}
+
+.badge-low {
+  color: #9e9e9e;
+}
+
+.genre-badge span {
+  color: #7c83f5;
+}
+
+.popular-badge .popular {
+  color: #ffd700;
+}
+
+.popular-badge .normal {
+  color: #666;
+}
+
+/* Trending tag */
+.trending-tag {
+  margin-top: 6px;
+  display: inline-block;
+  background: rgba(245, 166, 35, 0.15);
+  border: 1px solid #f5a623;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #f5a623;
+  width: fit-content;
+}
+
+/* Empty state */
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 80px 20px;
+  color: #555;
+  font-size: 1.4rem;
+}
